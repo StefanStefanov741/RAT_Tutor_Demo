@@ -1,0 +1,8 @@
+Pillow
+chromadb
+python-dotenv
+pydantic-ai
+gradio
+langchain-openai>=0.0.5
+langchain-community>=0.0.10
+langchain>=0.1.0

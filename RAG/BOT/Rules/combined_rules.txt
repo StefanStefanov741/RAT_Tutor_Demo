@@ -1,0 +1,573 @@
+--- 02 - Deliverables Phase 1.pdf ---
+Master Research Projects
+1st phase deliverables -
+agendas and minutes
+So, how’s things?
+Did you meet with your project supervisor?
+Did you go prepared?
+How are you organizing your group?
+… your work?
+How did you organize the meeting with your supervisor?
+Organizing meetings
+1. Be sure you know the purpose of the meeting
+Make and share an agenda 2. Start on time, end early 3. Maintain focus
+Designate a chair to guard the flow and avoid chaos 4. Summarize agreements and assign action points 5. Make sure the outcome of the meeting isn’t lost
+Designate someone to take down minutes
+Minutes
+You don’t have to write down everything that was said.
+You’re meant to capture the essence of the meeting, including: • decisions made
+these can include objections made, vote outcomes/counts, etc
+next steps planned • action items
+items to be held over
+Minutes usually also include
+date and time, attendees, any documents shared, acceptance of previous minutes, next meeting time if known, …
+Action Points
+Specific: make sure the action is described precisely, targeted
+Measurable: suggest an indicator for progress
+Assigned: make sure you specify who will do it
+Realistic: make the actions attainable
+Time-related: include a deadline (and possibly start time)
+The agenda
+Include who, where and when: Date, time, location, (expec.) attendees
+Can include a brief statement of the purpose/goal/expected outcome
+Outline the issues that should be covered/decided Include any documents/items required for preparation
+Don’t forget to include time for:
+announcements • checking/agreeing with the minutes of last time • discussion/other business at the end
+e t a p m e t a d n e g A
+l
+AGENDA <DATE> MASTER Research Project 2018-2019, semester 1, group <x> Chairman: <name> Secretary: <name>
+Invited: <name>, <name>, … , <supervisor name>, <coordinator name> Location: <room> Time: <…>
+1. Announcements 2. Minutes of the last meeting 3. Status of the project Action points 1. Progress 2. Difficulties 3. … 4.
+4. Group Cooperation / Issues 5. Next steps 6. Any other business
+1st phase deliverable: Project plan
+Writing project plans is a big part of many AI and DS professions
+Academic: research proposals to look for funding R&D: proposals looking for time and staff Business: business plans looking for investors
+Here: Research Project Plan • Context with motivation • Concepts and approach • Deliverables • Time management: milestones • Risk analysis and contingency plans No need for market research and financial plans Also no need for project team introduction
+What? Why?How? When? (Who and Where not needed)
+Context and Motivation
+Describes the problem/task/goal/idea in a general context
+Domain Relevance State of the Art Open issues Objectives Research Questions
+Concepts and approach
+How will you be tackling/solving this?
+Concepts • Existing Technologies • Methods • Terminology
+Approach • What will you be doing with these technologies? • How will you apply them?
+Deliverables
+What will be the end result of your project?
+Database • Algorithm • Mathematical Proof • Software • Test-results • Scientific Conclusions
+g j u v i n H a e w ) d a f a i s d
+n
+t o e li v e g
+n
+e o
+e ( a r
+u
+r o b l e ! ! !
+“Requirements documents”
+Be precise when describing deliverables
+Define the reaches of your intended solution
+State what the context is in which you are working (hardware, data, …)
+Include the difficulties you have to work with/around, complain!
+State as precisely as possible what your solution will do
+Include all bells and whistles, be proud!
+Define the limits of your intended solution
+“It only works for spherical chickens in a vacuum” ( https://www.youtube.com/watch?v=StHMKdvuHN0 )
+Time Management
+When will you be doing what?
+How much time is required for …?
+What depends on what?
+Parallel?
+Build a plan that takes deadlines into account.
+Gantt Charts
+Milestones
+Times at which to check progress • Synchronization points • Used to determine critical path
+What? • Deadlines & End date • Deliverables required for project progress • Outside events/communication and Feedback moments
+Use as many as you need to monitor your progress well
+Risk analysis
+Think about risks for the project
+Identify, judge severity and likelihood
+Come up with alternatives / contingency plan(s)
+An (abbreviated) example: Identify Banksy using Image Processing Techniques
+Context: Bansky Media attention Data collection Deep learning advancements Image processing
+“Can current state of the art image processing techniques unveil the true identity of the artist Banksy?”
+Concepts: Deep learning and Autoencoders General distances Clustering
+Approach: Identify suspects and collect artwork Build clusters of art-works See if clusters match identities See where Banksy images are clustered
+Better research questions:
+1. What kind/amount/quality of image data is publicly available about the work of street/stencil artists?
+2. Does an automatic clustering of stencil artist image data lead to an artist-oriented separation of the data? 1. When using a CNN generated image embedding? 2. When using a Universal Distance function?
+3. Does the available data and described clustering lead to a trustworthy prediction of the identity of the artist Banksy?
+Deliverables: Database of artworks (of street artists) Distance(s) defined on images of artworks Identity prediction of Banksy Report / Presentation / Website / Software
+Milestones: Database of images Conv neural net trained on images Implementation of universal distance Set of clustering implementations Reports / Presentations
+Risks: 1. Not enough data from street/stencil artists
+Use a pre-trained network • Use other artworks
+2. Clusters do not separate artists
+Use a feature based approach instead of a identity based approach
+3. Universal distance does not produce meaningful results for artimages • Look at more specialized distances based on engineered image features
+How long should our report/plan/paper be?
+"Things should be as simple as possible, but no simpler” Albert Einstein (actually: “It can scarcely be denied that the supreme goal of all theory is to make the irreducible basic elements as simple and as few as possible without having to surrender the adequate representation of a single datum of experience.” from "On the Method of Theoretical Physics" in Philosophy of Science, Vol. 1, No. 2 (April 1934), pp. 163-169., p. 165.)
+“Reports should be as short as possible, but no shorter” DKE (and probably all teaching) staff
+Include all that needs to be included, leave out the fluff.
+Plagiarism
+Borrowing is okay, stealing is not!
+Don’t copy/paste text and submit it as your own
+Write your own text
+Attribute ideas to whom they belong
+Be proud of your own contributions
+https://tutorials.library.maastrichtuniversity.nl/referencing-avoiding-plagiarism/
+Peer feedback (still new-ish!)
+At the end of each phase (we will probably add phase 3 this run.)
+we will ask you to evaluate your teammates • we will ask you to read and reflect on the evaluation of you • We can discuss what you have learned in a project meeting
+Only available to the coordinators, not to your supervisor, but if we notice things going wrong, we will inform the supervisors in a filtered and neutral manner
+
+--- Block Book Master Research Project - Semester 1.pdf ---
+Master Research Project Block-book – Semester 1
+In this document, the structure of the Master Research Projects is explained. This document is supported by a lecture and the accompanying slides.
+Project Set-up The research projects are performed as group work with 5 to 6 students per group (some deviations might happen). There are three project coordinators, who are responsible for guiding the student groups through the organizational part of the project, who will monitor group cooperation and contributions and can be used as a sound board for potential problems. There are also two project examiner per project (often also referred to as supervisors) who will act in the dual role of project client, i.e. the ones who comes up with the assignment and who has to approve your suggested solution and deliverables and the topic expert, i.e. the ones who you should approach with your ideas and work-plans and who can guide you to relevant existing work and state-of-the-art. Of course, you are free to consult with other experts as you see fit during the course of the project.
+Timeline The research projects run over a single semester, which is split into 3 periods. The projects are worth 6 ECTS, the same as the regular courses, which means that you are expected to work on the project for about 168 hours per group member. During the two teaching periods, students are each expected to spend about 4 hours on the project per week. With groups of 5 to 6 students, this add up to over a one person half-week, so progress is expected each week. Additionally, there are weekly (or almost weekly) meetings with either the project coordinator or the project supervisor or both. You are free to ask for additional meetings as you see fit, but please be aware that these will be dealt with according to availability of whomever you want to talk to.
+During the first period (or phase) the main tasks are to interpret the project assignment, look for information and literature on the subject, make informed choices and decisions with the goal of producing a project plan that includes research questions, a work plan, a risk analysis with contingency plans and a set of deliverables that the project examiner agrees with. Be aware that constructing a good project plan will require substantial research and/or interviews with experts or stakeholders and usually also requires some preliminary experimentation, tests and trials. Besides handing in a written project plan, at the end of phase 1, each group presents the plan during an interim presentation. For this presentation, time is reserved (approx. 15 minutes, but deviations are possible depending on the number of project groups) to inform the audience (other students and lecturers) of their findings, plans and possibly results so far, and the remaining time is used to both receive feedback and suggestions from the project supervisor and possibly other lecturers or students, and can also be used by the students to ask content related questions to the present lecturers. Minutes have to be taken during this meeting that contain the remarks of the examiners and the actions that result from these remarks.
+The second phase runs during the second teaching period of the semester. During this phase, the emphasis is on things like data collection, modeling and testing different
+approaches and getting feedback about feasibility and adapting the strategy if necessary. The last few weeks are focused on planning and setting up the tasks for phase 3. The interim presentation, which uses the same practical set-up as the one at the end of phase 1, can highlight some of the findings resulting from phase 2, but should focus on the planning of phase 3. Besides the presentation, each group has to deliver a laymen’s description of the project.
+Phase three, the last three weeks of the semester, students work full time on the project. At the end of this phase, each group hands in their final project report and other deliverables to the project coordinator and supervisor. The project is concluded with a longer seminar (e.g. 30 minutes of presenting, 15 minutes of questions, but again, deviations are possible) by each group. These presentations are public and at the least, the whole DACS community, including bachelor students are invited to attend.
+Schedule Period 1
+Week 1
+Week 2
+End of Week 2
+Week 4
+Week 5
+Week 6
+End of Week 6
+Joint Project Opening (lecture)
+Meeting with supervisor
+Joint project meeting (lecture)
+Meeting with supervisor
+Group-based. meeting with coordinator
+Meeting with supervisor
+Presentations First Phase
+Submit your preferences Topic Assignment
+Get informed about their view on the project
+Clarify period 1 goals and how to get organized
+Match your view on the task with their expectations
+Discuss progress and group organization
+Handing in requirements document/pr oject plan and discuss plan of attack
+Context Task definition
+Project plan
+Schedule Period 2
+Week 1
+Week 2
+Week 3
+Week 4
+Week 5
+Week 6
+End of Week 6
+Evaluation Period 1
+Meeting with supervisor
+Meeting with coordinator
+Meeting with supervisor
+Meeting with coordinator
+Presentations Second Phase
+With coordinator (and possibly supervisor)
+Hand in Text for Laymen
+Schedule Period 3
+Monday
+Tuesday
+Wednesday
+Thursday
+Friday
+Evaluation period 2 + realigning goals
+At least 1 meeting with Supervisor
+Meeting with coordinator
+At least 1 meeting with Supervisor
+Meeting with coordinator
+Deadline for report
+Final Presentations
+In the schedules above, red indicates meetings and event scheduled for you, green indicates meetings you have to organize yourself. For coordinator meetings, the scheduling often happens through a Doodle.
+Reporting and grading The project encompasses three main reporting events. The presentations after the first and second phase supplies the students with feedback on their interpretation of the project assignment, their choices made and their planning for the next period. For the examiners, the presentations of phases 1 and 2 enable them to judge if more information and tutoring are needed. At the end of phase 3 the final presentation takes place in front of the DACS community and its purpose is to showcase the results obtained by the group. Besides these main reporting events, there are (nearly) weekly meeting scheduled at which the students report on their activities, can get feedback on their progress and ask questions on how to proceed or deal with problems they encountered. The project coordinator can help with project management issues and group dynamics, while the project examiner can be consulted about topic specific issues.
+Because the assignments differ for the different groups, and because these assignments are usually actual research questions, which means that their outcome can’t always be predicted, it is very hard if not impossible to compare and grade student performance on the outcome of the projects alone. Grading of the project is done through a so called rubric that lists a number of skills that students are supposed to learn and train during project work, such as project planning, reporting, cooperation, etc. The rubric is available through the Student Portal and includes guidelines about what is expected. While the three reports listed earlier offer the greatest insight for the examiners into the project progress and handling, the final grade for the project is not based solely on the three produced reports but on how the group handled the different stages and the project as a whole. Of course, a large correlation is evident between the performance and work-ethic of students during the project and its results.
+The final project result will be a group result unless a student hasn’t shown enough attendance and/or participation. In case of insufficient participation, the examiners can decide to give him or her an additional assignment. The examiners can, in individual cases, decide to deviate from the group result in a positive or negative direction. The student concerned must receive a warning beforehand so that he/she has the opportunity to improve his or her contribution.
+If plagiarism is observed, sanctions will follow. Reference other people’s work when you use it and clearly highlight you own contributions to avoid any misunderstandings. Look also for the regulations on education and exams at the educational site of DACS or in the Student Handbook. You can also find the Rules and Regulations document in Canvas.
+Project Meetings The aim of a project meeting is to report and track the state of the project, by looking both backward and forward and compare obtained results with the project plan, and analyzing any deviations observed and making agreements on any adjustments required. It is
+important to make the most out of these meetings, as the time you have during them is limited.
+On-campus attendance and participation in the project meetings and project skills trainings, is mandatory.
+It is important to be well prepared for these meetings. You should e.g. prepare a short statement to set out the state of the project, have a list of issues you want to discuss or questions you want to ask. To help you make the most of these meetings, you can rely on standard meeting structures, and adapt these to your own needs.
+An example agenda To help you structure the meeting and not oversee any necessary parts or issues, it is best to make up an agenda for each meeting, and share this agenda in time with all attendees so that everyone can prepare for the meeting to come.
+What follows is a standard agenda, that you can either follow or adapt to your needs:
+1. Opening 2. Announcements
+a. by the group members b. by the tutor
+3. 4. Minutes last meeting (mention date of meeting!) 5. State of the courses 6. State of the project
+Incoming/outgoing messages or mail
+a. Planning b. Correction of the planning c. Discussion on the results of a brainstorm session or of a sub group
+7. Cooperation 8. Appointments a. b. organization of the work c. chairman and secretary next meeting tasks to be done
+9. Any other business
+Minutes should be taken of each meeting, e.g. as a reminder for the participants on the made agreements, to refer back to at any future time. To make sure nothing is accidentally left out, these minutes are usually approved or corrected at the start of the next meeting. The minutes should always include a date and the names of those present and absent.
+To make sure the meeting runs fluently, two roles are important to assign to group members, and should be rotated each meeting:
+
+
+The chairman takes care that everybody can participate, that the atmosphere in the group is safe and open, and that conclusions are drawn and decisions are made. Summarizing is an important skill for a chairman. The secretary takes care of the minutes. He/she makes them available at the latest one day before the next meeting to every group member and the tutor.
+Making up the agenda for a meeting is the joint responsibility of the chairman and the secretary.
+
+--- Course Manual MRP 2425_v2.pdf ---
+Research Project AI 1 & DSDM 1 (Code KEN4130 & KEN4230)
+MASTER RESEARCH PROJECTS
+SEMESTER 1
+AY 24-25 Project Manual
+Project proposal •Skill class 1: LaTeX •Skill class 2: Advanced Writing •Skill Class 3 – Peer feedback phase 1
+Period 2 (6 weeks)
+Midterm presentation •Layman's social media text •Skill Class 4 – Master Career Track 1 – Get to know yourself (MCT) •Skill Class 5 – Career Workshop •Skill Class 6 – Peer feedback phase 2
+Final Report •Final Presentation
+Period 1 (8 weeks)
+Period 3 (3 weeks)
+MAIN COORDINATOR:
+DR. LINDA RIESWIJK
+PROJECT COORDINATORS:
+DR. LINDA RIESWIJK
+DR. GIJS SCHOENMAKERS
+DR. MENICA DIBENEDETTO
+SUPERVISORS: PROJECT DEPENDANT
+1
+Research Project AI 1 & DSDM 1 (Code KEN4130 & KEN4230)
+Research Project AI 1 & DSDM 1 (Code KEN4130 & KEN4230) (6 ECTS) In this document, the structure of the Master Research Projects is explained. This document is supported by two lectures and the accompanying slides.
+Programs: Master in Artificial Intelligence and Master Data Science for Decision Making
+Academic Year: 2024-2025
+Period(s): Semester 1 (period 1, 2 and 3)
+Contact Information
+Course coordinator: Dr. Linda Rieswijk Preferred contact information: linda.rieswijk@maastrichtuniversity.nl DACS office location: C4.025 Examiner(s)/Supervisor(s): Project dependent Project coordinator(s): Dr. Gijs Schoenmakers, Dr. Menica Dibenedetto and Dr. Linda Rieswijk
+Course Description and Intended Learning Outcomes Desired prior knowledge: None
+Prerequisites: None
+Project Set-up: The research projects are performed as group work with 5 to 6 students per group (some deviations might happen). There are three project coordinators (of which one is the main project coordinator; responsible for all the administrative things related to the course), who are responsible for guiding the student groups through the organizational part of the project, who will monitor group cooperation and contributions and can be used as a sound board for potential problems. There is also a project examiner (often also referred to as supervisor) who will act in the dual role of project client, i.e. the one who comes up with the assignment and who has to approve your suggested solution and deliverables and the topic expert, i.e. the one who you should approach with your ideas and work-plans and who can guide you to relevant existing work and state-of-the-art. Of course, you are free to consult with other experts as you see fit during the course of the project.
+Timeline During the first period (or phase) two introductory lectures will take place; Lecture Project Opening (week 1) and Lecture Deliverables (week 2). During the first lecture the project topics will be presented (a more extensive description of the projects can be found via Canvas). After the lecture is done, students may indicate their preference using a Google form shared on Canvas. The main tasks of phase 1 are to interpret the project assignment, look for information and literature on the subject, make informed choices and decisions with the goal of producing a project plan that includes research questions, a work plan, a risk analysis with contingency plans and a set of deliverables that the project examiner agrees with. Be aware that constructing a good project plan will require substantial research and/or interviews with experts or stakeholders and usually also requires some preliminary experimentation, tests and trials. Students are expected, to work full time on the project during week 8 of the first phase. At the end of this week, the students will hand in their written project plan. In this phase,
+2
+Research Project AI 1 & DSDM 1 (Code KEN4130 & KEN4230)
+three skill classes will be offered: Skill Class 1 – LaTeX, Skill Class 2 Academic Writing and Skill Class 3 – Peer feedback phase 1. The project plan will also be checked by the language center.
+The second phase runs during the second teaching period of the semester. Each group presents the plan during an midterm presentation in week 4 of this phase. For this presentation, time is reserved (approx. 15 minutes, but deviations are possible depending on the number of project groups) to inform the supervisors of their findings, plans and possibly results so far, and the remaining time is used to both receive feedback and suggestions from the project supervisors, and can also be used by the students to ask content related questions. Minutes have to be taken during this meeting that contain the remarks of the examiners and the actions that result from these remarks. During the second phase, the emphasis is on things like data collection, modeling and testing different approaches and getting feedback about feasibility and adapting the strategy if necessary. The last few weeks are focused on planning and setting up the tasks for phase 3. Besides the midterm presentation, each group has to deliver a laymen’s social media post of the project which may be published on the social media channels of the program. In this phase, two skill classes will be offered: Skill Class 4 – Master Career Track 1 – Get to know yourself (MCT), Skill Class 5 – Career Workshop and Skill Class 6 – Peer feedback phase 2.
+Phase three, the last three weeks of the semester, students work full time on the project. At the end of this phase, each group hands in their final project report and other deliverables to the project coordinator and supervisor. The project is concluded with a longer seminar (e.g. 30 minutes of presenting, 15 minutes of questions, but again, deviations are possible) by each group. These presentations are public and the whole DACS community will be invited.
+Formal models that will be investigated: Project dependent
+Knowledge and understanding: Students get to know and possibly contribute to state of the art methods within the fields of Artificial Intelligence and/or Data Science for Decision Making to answer an open question.
+Applying knowledge and understanding: Student write their own research plan in coordination with a staff member (plus possibly outsiders) who act as clients with an open question. Students with different backgrounds and from both masters work together in teams to build and evaluate an answer to an open question. Students find, judge the suitability, apply, and evaluate state of the art techniques to answer questions and construct applications in the field of Artificial Intelligence and Data Science. Students apply the accumulated knowledge from other educational activities in application specific areas
+Making judgements: Students judge feasibility of tasks, attainability of goals, and the amount of work involved. Students think about the possible consequences of their work. Students evaluate state of the art and the applicability and scope of research results.
+Communication: Students will learn to: (1) orally communicate and cooperate with peers (2) orally report on progress and intermediate results to superiors (3) orally negotiate and communicate with clients
+3
+Research Project AI 1 & DSDM 1 (Code KEN4130 & KEN4230)
+(4) communicate their ideas in written form, both for an academic and a general audience (5) give effective presentations
+Learning skills: Students increase their own level of knowledge in a specialized sub-discipline of the field of Artificial Intelligence and/or Data Science. Students perform research into recent state of the art techniques. Students learn that the field of Artificial Intelligence and Data Science are constantly evolving beyond what is taught in class
+Course Materials
+Slides will be provided via Canvas at the end of joint information sessions (week 1 and week 2). Literature will be provided by the project supervisors.
+Study Load
+The research projects run over a single semester, which is split into 3 periods. The projects are worth 6 ECTS, the same as the regular courses, which means that you are expected to work on the project for about 168 hours per group member. During the two teaching periods, students are each expected to spend about 4 hours on the project per week. With groups of 5 to 6 students, this add up to over a one person half-week, so progress is expected each week. Additionally, there are weekly (or almost weekly) meetings with either the project coordinator or the project supervisor or both. You are free to ask for additional meetings as you see fit, but please be aware that these will be dealt with according to availability of whomever you want to talk to.
+Assignments, examination moments and skill classes
+Assignments (hand in via Canvas)
+Project plan • Peer feedback phase 1 • • Peer feedback phase 2 • Final report (including an overview of who did what) • Final product (e.g. code)
+Layman’s social media text
+Examination moment
+Midterm presentation (15 minutes presentation + 15 minutes Q&A) • Final presentation (30 minutes presentation + 15 minutes Q&A)
+Skill classes
+Skill Class 1: LaTeX (for everyone except February starters or DACS-bachelors) • Skill Class 2: Academic Writing (for everyone except February starters or DACS-bachelors) • Skill Class 3: Peer feedback phase 1 (for everyone) • Skill Class 4: Master Career Track 1 – Get to know yourself (MCT) (for everyone) • Skill Class 5: Career Workshop (for everyone) • Skill Class 6: Peer feedback phase 2 (for everyone) 4
+Research Project AI 1 & DSDM 1 (Code KEN4130 & KEN4230)
+Attendance rules
+As mentioned in article 5.4 of the Rules and Regulations document;
+On-campus attendance and participation in the project meetings and project skills trainings, is
+mandatory, see Article 4.4 of the EER. Missing a meeting/training in this article means failure to be present during part of or the complete meeting/training, inadequate participation or inadequately completing the assignments. For project meetings the project tutor or project coordinator decides whether a student missed it or not, and for the skill trainings the lecturer or project coordinator. • All project meetings are mandatory. One project meeting may be missed each block of the three blocks of a semester, without consequences, as an arrangement to cover force majeure and may only be used as such. If two or more meetings are missed in the first or second block of the semester, the student will not have access to the exam of that project phase and that phase will count as grade zero. If two meetings are missed in the third block of the semester, the student will automatically receive a lowered individual grade. If three or more meetings are missed in the third block of the semester, the student will not have access to the exam of that project phase and that phase will count as grade zero.
+Participation in project skill trainings is taken into account in the final grading. If a student has missed three or more skills trainings, the student will not be able to participate in the final examination of the project, meaning that an NG is given for the project. This NG will also be awarded if after the final examination it turns out that a student that was ineligible still participated.
+The arrangements that offer the possibility to miss project meetings and skill classes should not be taken lightly and only be used in a case of clear force majeure. Exemptions may apply depending on whether a student joined in February 2024 or has done a bachelor at DACS.
+Use AI tools
+Spelling and Grammar: Generative AI may be used for minor corrections in spelling and grammar. However, all such use must be fully disclosed. Any reformulation of sentences using AI must also be reported, and students are expected to limit this to minimal changes.
+Research and Related Work: While students may use generative AI to assist in finding related work for projects or theses, this must be done with caution. The student must personally evaluate the relevance of any AI-suggested work. Full disclosure of AI use is mandatory, and students are solely responsible for any important works that AI fails to identify.
+Text Generation: The use of AI to generate large sections of text is strictly prohibited. Students are expected to develop and demonstrate their own proficiency in scientific writing. Exceptions may only be made if the use of AI does not impact the assessment of Intended Learning Outcomes (ILOs), and even then, it must be explicitly approved by the instructor. In such cases, detailed disclosure is required, including the AI prompts, the generated output, and specific areas where AI-generated text was incorporated.
+Code Generation: The use of generative AI to produce code is highly restricted. In courses requiring programming and algorithmic thinking, students must demonstrate their own abilities. At basic levels, AI assistance is not allowed. For more advanced tasks, where AI is used to generate code for well-defined, routine subproblems, it may be permitted only if it does not compromise the assessment of the course’s ILOs. Every instance of AI use in coding must be disclosed in detail, specifying the exact code sections generated by AI. Idea Generation: The use of generative AI to produce ideas is strictly forbidden. Ideas generated by AI are not the student's own and cannot be claimed as such. Furthermore, the originality of AI-generated
+
+5
+Research Project AI 1 & DSDM 1 (Code KEN4130 & KEN4230)
+ideas is questionable, potentially leading to issues of academic integrity. The use of AI for idea generation is not allowed under any circumstances across all programs.
+Resit
+Students may be given additional time to write an updated version of the final report if the first submission is of reasonable quality but insufficient for passing (grade > 4).
+Grading
+General provisions of course assessment
+Assessment at DACS is regulated by the Education and Examination Regulations (EER). Some of the main points therein are:
+Every course gets a single final grade, which is an integer from the range [1–10]. • A student passes the course, if and only if the final grade is 6.0 or higher. • A resit of a course is provided during the same academic year. The details of the extent and form of the resit can vary from the regular exam, and is provided in the Resit section of this document.
+Student is allowed to inspect the grading of every assessment component of the course. The
+inspection of the final grade is regulated by EER: students may, within 10 working days after the result (grade) for the course has been made official, inspect their assessment, and the required standards based on which the assessment has been done.
+Graded components of the course assessment During the teaching and examination period of the course, the following components will be graded, and will count towards the final grade of the course:
+First Phase: Project plan • Second Phase: Layman’s text and a midterm presentation • Final Phase: Project report and final presentation
+Meanwhile, throughout the semester, a minimum of seven project coordinator meetings and seven project supervisor meetings are used to collect feedback on group cooperation, coordination and communication. All components are scored at the end of the project in the form of an evaluation rubric.
+Calculation of the final grade
+Total grade = 0.15 * first phase grade + 0.15 *second phase grade + 0.7 final phase grade – any points lost due to failed attendance requirements or skill classes, as defined in the rules and regulations. . These grades are then rescaled to a range 0 to 9.
+The skill trainings are graded on a scale from 0 to 1.
+a. If a student has participated fully in all skill classes, where the student also has a passing grade for all assignments, the student will receive the grade of 1 for the skill trainings.
+b. If a student has participated fully in all but one skill trainings, where fully participating includes that the student has a passing grade for all assignments, the student will receive a grade of 0.5 for the skill classes. c. If the student fully participated in all but two skill trainings, the student will receive a grade of 0.0 for the skill trainings.
+d. If the student did not participate fully in three or more skill trainings, the student will not be able to participate in the final examination of the project, meaning that an NG is given for the project.
+6
+Research Project AI 1 & DSDM 1 (Code KEN4130 & KEN4230)
+Course Schedule (assignment deadlines)
+Schedule Period 1
+Week 1
+(02/0906/09)
+Week 2 (09/0913/09)
+End of Week 2 (13/09)
+Week 4 (23/0927/09)
+Week 5 (30/0904/10)
+Week 8 (21/1025/10)
+Lecture Project Opening (06/09)
+Meeting with supervisor
+Lecture Deliverables (13/09)
+Meeting with supervisor
+Meeting with
+coordinator
+Work on project full time
+Submit your preferences (deadline: 08/09)
+Get informed about their view on the project
+Clarify period 1 goals and how to get organized
+Match your view on the task with their expectations
+Discuss progress and group organization
+Hand In project plan at the end of the week (25/10)
+Fill out peer feedback of period 1 (27/10)
+Topic Assignment (09/09)
+Skill Class LaTeX: week 4 (online on 27/09; for everyone except the February starters and DACS-bachelors)
+Skill Class Academic Writing: week 5/6 (on site lecture on 01/10 and on site workshop 03/10, 08/10 or 10/10; for everyone except the February starters and DACS-bachelors)
+Assignment Academic Writing: week 8 (for each group; project plan will be checked by the language center and provided with feedback)
+Skill Class Peer Feedback Phase 1: week 8 (online assignment with deadline 27/10; for everyone)
+Schedule Period 2
+Week 1 (28/1001/11)
+Week 2 (04/1108/11)
+Week 2/3 (04/1115/11)
+Week 4 (18/1122/11)
+Week 5 (25/1129/11)
+Week 6 (02/1206/12)
+End of Week 6 (06/12)
+Deadline project plan grade (01/11)
+Meeting with coordinator
+Meeting with supervisor
+Midterm presentation (22/11)
+Meeting with supervisor
+Meeting with coordinator
+Finalize layman social media post
+Evaluation peer feedback period 1 (04/11)
+Discuss grade project plan and plans phase 2
+Present progress and receive feedback from supervisors (22/11)
+Discuss progress and plans phase 3
+Discuss progress and group organization
+Hand In layman social media post text (06/12)
+Fill out peer feedback of period 2 (08/12)
+7
+Research Project AI 1 & DSDM 1 (Code KEN4130 & KEN4230)
+Skills Class Master Career Track 1 – Get to know yourself (MCT): week 1 (30/10; mandatory for everyone)
+Skill Class Career Workshop (CW): week 4/5 (19/11, 20/11 or 27/11; mandatory for everyone)
+Skill Class Peer Feedback Phase 2: week 6 (online assignment with deadline 08/12; for everyone)
+Schedule Period 3
+Monday
+Tuesday (
+Wednesday
+Thursday
+Friday
+Week 1 (06/0110/01)
+Evaluation peer feedback
+At least 1 meeting with supervisor
+period 2 + realigning goals
+Week 2 (13/0117/01)
+Meeting with coordinator
+At least 1 meeting with supervisor
+Week 3 (20/0124/01)
+Meeting with coordinator (optional)
+Deadline for final report (22/01)
+Final presentations (24/01)
+In the schedules above, red indicates meetings and event scheduled for you, green indicates meetings you have to organize yourself. For coordinator meetings, the scheduling often happens through a Doodle. The items highlighted in yellow indicate the assignment deadlines and examination moments.
+8
+
+--- Project Opening_MRP_Slides_Sem1_2324.pdf ---
+Master Research Projects – Opening
+Dr. Linda Rieswijk
+Dr. Linda Rieswijk
+Lecturer DACS
+Course Coordinator
+Teaching Staff
+Dr. Gijs Schoenmakers
+Dr. Menica Dibenedetto
+Lecturer DACS
+Assistent Professor
+Project Coordinator
+Project Coordinator
+Research Project
+Develop research skills
+Develop project management skills
+Develop group cooperation skills
+Develop communication and reporting skills
+and
+Reinforce knowledge gained in the lectures
+Develop research skills
+Assignments will be unclear
+High level descriptions of an idea/task
+Solutions will be unclear
+The project assignments haven’t had a test run • The project supervisor used his experience and knowledge to make an educated guess about the amount of work involved
+The amount of solution that can be found will be unclear
+It’s research, not an implementation exercise
+Develop project management skills
+From setting project goals, sub-goals, milestones, risk contingency plans, …
+Your task is to define your task according to the expectations of a “client”
+Over task division, group organization, cooperation set-up, …
+You need to get organized
+To taking up different roles: leader, secretary, teacher, …
+You need to take up the responsibilities
+Developing group management skills
+Role and task division
+Structure project meetings
+Conflict management
+Cooperation under deadlines
+Developing communication skills
+In group:
+setting goals • meeting deadlines • conflict resolution
+External:
+progress reports • asking for help • scientific communication • presenting / report writing
+What to aim for?
+Academic impact:
+Research project results have been published and presented at international conferences/workshops.
+Can get you on the radar of lecturers when looking for internships, thesis supervision and eventually PhD positions
+Professional impact:
+Research project results have been used in real world environments
+Can put you on the radar of a company when looking for internships and eventually a job
+Structure: Welcome to “DACS Inc.”
+We’re the boss!
+You are our staff
+Other DKE lecturers (and outside contacts) will be our clients
+1. They present us with a bunch of problems 2. You must be divided over these problems 3. You make a contract with the client about what to produce by the end of the semester (phase 1) 4. Then you produce it! (phase 2 and 3)
+Group construction
+All topics need a group to work on it.
+You’re first task is to let me know your preference over the topic by ranking them:
+[2,6,3,21,5,1,9,19,10,15,12,18,11,1,14,4,7,17,13,8,16,20] [2,6,3,21,5,1,9,19,10,15,12,18,11,1,14,4,7,17,13,8,16,20]
+My task is then to find a matching between you and the topics
+Constraint 1: all topics need a group • Constraint 2: a group should consist out of approx. 6 students
+The road of least disappointment:
+Imagine that your least favorite topic was the only topic and all groups had to do that one. 
+Submitting your ranking!!!
+This is the most important slide of today!
+You will upload your ranking of topics as follows: [x,y,...,z] where x is the ranking you give to topic 1, y is the ranking of topic 2, ..., and z is the ranking of topic 21.
+So, submitting [2,6,8,3,1,9,17,21,10,15,5,18,12,11,19,14,4,7,13,16,20] means that you like topic 5 the best, and would prefer not getting topic 8.
+Submitting your preferences any other way means you are volunteering for a random project …
+How? Integer Linear Programming
+Cost = your preference ranking
+First find a solution where everyone has at least their Xth favorite topic?
+Then optimize sum of costs!
+(written by Luuk van Egeraat … former DACS student)
+Expected amount of work
+1 ECTS = 28 hours
+6 ECTS = 168 hours … per person
+Phase 1 & 2: 4 hours per week per person
+>½ work week per group: progress is expected!!
+Phase 3: 3 weeks full time
+(parallel process: requires some preparation to be efficient)
+Deliverables
+Phase 1: Project plan with requirements document
++-15 minutes presentation
+Phase 2: 500-words Layman's blogpost of project
++-15 minutes presentation
+Phase 3: Project report
+longer (30 min) presentation
+Phase 1: Setting your goals
+Find out what the task is
+Explore the context of the assignment • Set the project’s boundaries, constraints, ... • Come up with research questions, deliverables, requirements, … • This requires research, and possibly preliminary experiments/proofs/… TOGETHER WITH / ACCORDING TO THE PROJECT SUPERVISOR(S) Build a plan to reach these goals More on this next week!
+Translate deliverables into milestones • Estimate man-power required to build timeline • Start building a task division • Identify risks and come up with contingency plans
+Schedule Phase 1 – (4 hours per person per week)
+Week 1
+Week 2 (or 3)
+End of Week 2
+Week 4
+Week 5
+Week 6
+End of Week 6
+Joint Project Opening (lecture)
+Submit your preferences Topic Assignment
+Meeting with supervisor
+Get informed about their view on the project
+Joint project meeting (lecture)
+Clarify period 1 goals and how to get organized
+Meeting with supervisor
+Match your view on the task with their expectations
+Indiv. project meeting with coordinator Discuss progress and group organization
+Meeting with supervisor
+Handing in requirements document/proj ect plan and discuss plan of attack
+Presentations First Phase (Friday October 13)
+Context Task definition
+Project plan
+on your schedule to arrange yourselves, sometimes through Doodle, but obligatory!!
+Pay Attention!! No deadline other than: “During week 6 before Friday” YOU ARRANGE THIS!
+Phase 2: Modeling and Testing
+More research
+Modeling the problem
+Implementing first versions of different approaches
+Running (initial) tests
+Write a 500-word layman’s blog post, build a skeleton of the final report & plan and get ready for phase 3
+Schedule Period 5 – (4 hours per person per week)
+Week 1
+Week 2
+Week 3
+Week 4
+Week 5
+Week 6
+Evaluation Period 1
+With coordinator (and supervisor ?)
+Meeting with supervisor Meeting with coordinator Meeting
+with supervisor
+Meeting with coordinator
+Presentations Second Phase (Friday December 8)
+Hand in 500word Layman’s Blogpost
+on your schedule to arrange yourselves (but also obligatory)
+Phase 3: Burning the midnight oil
+This phase consists of a lot of work
+Implement, experiment, interpret, conclude, … and repeat …
+Write the final report Make a presentation
+There will be a surprising lack of details about the format! Gijs, Menica and I are not who you need to make happy with this report*, you will need to ask your client about the type of report (s)he expects.
+Unless we are your client …
+Schedule Phase 3
+Monday
+Tuesday
+Evaluation phase 2 + realigning goals
+Meeting with coordinator
+Meeting with coordinator
+Wednesday
+Thursday
+At least 1 meeting with Supervisor
+At least 1 meeting with Supervisor
+Deadline for report
+Friday
+Final Presentations (Friday January 26)
+Project meetings
+Report and track state of the project
+Look backward and forward
+Discuss deviations from the plan
+Analyze what happened • Agree on adaptations of the plan
+Discuss problems and come up with solutions
+Project management, group coordination – project coordinator • Topical questions and problems – project supervisor
+Maximum efficiency
+Prepare for project meetings
+Given time is limited, don’t waste it!
+Use structure to streamline meetings
+Agenda • Minutes • Clear role division: chairman, secretary
+Project Skills – Required attendance!! • Period 1
+• Academic Presenting Skills Workshop (for all)
+Intro to LaTeX: Workshop (for all non-DACS) and assignment (for all)*
+Period 3
+Career workshop by Staff Service Center (for all)
+Period 4
+Intro to LaTeX: Workshop (for February starters) and assignment (for all) • Academic Writing Skills Workshop (for all)
+you can reuse the assignment you used during your previous LaTeX workshop (for DACS bachelors/premaster or February starters)
+Use of Student Portal (Canvas)
+1. All slides and a document re-explaining the structure of the research project can be found there
+2. As will be the project topics 3. Assignments will be used to gather all deliverables, beginning with your preference ranking of the topics.
+4. Once groups have been constructed, we will also set up these groups in the Canvas course.
+Grading
+Group Grade – exceptions possible
+Not just the end product
+Project management & coordination • Academic skills • Professional skills • Communication
+Partial credit at the end of first two stages: indicative mostly
+15% first phase • 15% second phase • 70% end grade • The project grade is on a scale from 0 to 10, where the grade consists for 90% of the grade from the calculation above, to which the skill class grade is added.
+Attendance (Read the R&R 23-24!!)
+Project meetings Per block
+miss 1 project meeting = OK (in case of force majeure) • miss 2 meetings in block 1 or 2 = no access to exam of that project phase (=grade 0) • miss 2 meetings in block 3 = lowered individual grade • miss 3 (all) meetings in block 3 = no access to exam of that project phase (=grade 0)
+Skill Classes
+Attended and passed all assignments of skills trainings = grade of 1 • Attended and passed all but one all assignments of skills trainings = grade of 0.5 • Attended and passed all but two all assignments of skills trainings = grade of 0 • Miss ≥ 3 skills trainings = NG (no resit)
+Presentations
+miss phase 1 or 2 presentation: grade 0 • miss phase 3 presentation: grade 0 • miss ≥ 2 aforementioned examination moments = NG (no resit)
+!! The arrangements that offer the possibility to miss project meetings and skill classes should not be taken lightly and only be used in a case of clear force majeure.
+Topics
+1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19. 20. 21.
+Cheap and Efficient Pose Estimation for Personalised Boxing Training. Multi-stakeholder job recommender system explanations. Contextual Emotions: Can we Predict Emotions based on their Embedding in Texts? Investigating donor heterogeneity in autologus therapies to treat knee osteoarthritis. Which variants of MCTS work well in which games? Towards circular plastic – predicting properties of plastic mixes. Data Driven Signal Decomposition Through Neural Networks. Deception Detection through Voice. Automated assessment of learned content using conversational AI. Personal wildlife streaming channel. Rigorous Methods for Nonlinear Programming. Limit Order Book Data: Turning a Time Series into Events. Improving LIME explanations. The smell of polymers: prediction of molecular odor characteristics by deep learning models. Generating synthetic multi-platform social media datasets with LLMs. Automated Audio Captioning with Knowledge Infusion. Computational Geometry: Theory and Engineering. AI-based recruiters – are they fair? Data-driven model for fingerprinting plastic waste material using low-cost spectroscopy. Introducing the Future of Education: Affective Computing in XR educational settings. Real-World-Data enabled assessment for health regulatory decision making.
+Project preference submission (deadline September 10!!)
+Check the assignment on Canvas!! Deadline for submitting is September 10 at 23h59!!
+Questions?
+

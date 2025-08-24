@@ -1,0 +1,5 @@
+THE PROJECT PLAN MUST BE STRUCTURED AS A PROJECT PLAN WITH MANDATORY SECTIONS:
+-Introduction
+-Approach section
+-Deliverables section
+-Risk analysis section

@@ -1,0 +1,6 @@
+.venv/
+.env
+certificate.pem
+RAG/Database/Output
+RAG/Database/__pycache__
+RAG/BOT/__pycache__
